@@ -1,0 +1,6 @@
+github.com/carved4/go-wincall v1.2.7 h1:HwtlN7pTm+xd9c20D2WyXf82HwdcwuB7HlCwIByEnzY=
+github.com/carved4/go-wincall v1.2.7/go.mod h1:QLlWr2fIlL/VhCsIGBado544TgFKZ9ME677j3AwDi0E=
+github.com/carved4/go-wincall v1.2.8 h1:ZS59dEU230c7Rm8g8Yw2CaUhfgnERhPgyxkpiG2fWpQ=
+github.com/carved4/go-wincall v1.2.8/go.mod h1:QLlWr2fIlL/VhCsIGBado544TgFKZ9ME677j3AwDi0E=
+github.com/carved4/net v0.0.0-20260210053353-9b06da8e4be9 h1:k9V5lH/dY/tXoM3zn3uhqOy3yzFUb+vzpk7puJp+m14=
+github.com/carved4/net v0.0.0-20260210053353-9b06da8e4be9/go.mod h1:qA5xavRh00fLUoAxtVaFADPyDGaN74GpfMwS3QgTbRo=
